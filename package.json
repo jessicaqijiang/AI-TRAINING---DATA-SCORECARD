@@ -1,0 +1,32 @@
+{
+  "name": "data-scorecard-mvp",
+  "version": "1.0.0",
+  "description": "Data Quality Scorecard MVP - Monitor data quality with automated checks and scoring",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "keywords": [
+    "data-quality",
+    "scorecard",
+    "monitoring",
+    "validation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "js-yaml": "^4.1.0",
+    "nodemailer": "^7.0.10",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

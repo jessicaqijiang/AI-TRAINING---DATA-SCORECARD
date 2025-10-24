@@ -1,0 +1,21 @@
+id,name,email,phone,age,status
+1,John Smith,john.smith@email.com,555-0101,34,active
+2,Jane Doe,jane.doe@email.com,555-0102,28,active
+3,Bob Johnson,,555-0103,45,active
+4,Alice Williams,alice.w@email.com,,52,inactive
+5,Charlie Brown,charlie@email.com,555-0105,19,active
+6,Diana Prince,,555-0106,38,active
+7,Ethan Hunt,ethan.hunt@email.com,555-0107,41,active
+8,Fiona Gallagher,fiona@email.com,555-0108,29,active
+9,George Wilson,,555-0109,67,active
+10,Hannah Montana,hannah.montana@email.com,555-0110,22,active
+11,Ian McKellen,ian@email.com,555-0111,150,active
+12,Julia Roberts,,555-0112,36,inactive
+13,Kevin Hart,kevin@email.com,555-0113,31,active
+14,Laura Palmer,laura.palmer@email.com,,27,active
+15,Michael Scott,michael@email.com,555-0115,44,active
+16,Nancy Drew,,555-0116,25,active
+17,Oscar Wilde,oscar@email.com,555-0117,39,active
+18,Pam Beesly,pam@email.com,555-0118,33,active
+19,Quincy Jones,,555-0119,72,active
+20,Rachel Green,rachel@email.com,555-0120,30,active

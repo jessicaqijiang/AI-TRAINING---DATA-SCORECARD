@@ -1,0 +1,72 @@
+[
+  {
+    "order_id": "ORD001",
+    "customer_id": 1,
+    "total": 125.50,
+    "status": "completed",
+    "order_date": "2025-10-20"
+  },
+  {
+    "order_id": "ORD002",
+    "customer_id": 2,
+    "total": 89.99,
+    "status": "completed",
+    "order_date": "2025-10-20"
+  },
+  {
+    "order_id": "ORD003",
+    "customer_id": 3,
+    "total": -15.00,
+    "status": "cancelled",
+    "order_date": "2025-10-21"
+  },
+  {
+    "order_id": "ORD004",
+    "customer_id": 4,
+    "total": 234.75,
+    "status": "completed",
+    "order_date": "2025-10-21"
+  },
+  {
+    "order_id": "ORD005",
+    "customer_id": 5,
+    "total": 45.00,
+    "status": "pending",
+    "order_date": "2025-10-21"
+  },
+  {
+    "order_id": "ORD006",
+    "customer_id": 6,
+    "total": 312.99,
+    "status": "completed",
+    "order_date": "2025-10-22"
+  },
+  {
+    "order_id": "ORD007",
+    "customer_id": 7,
+    "total": "invalid",
+    "status": "completed",
+    "order_date": "2025-10-22"
+  },
+  {
+    "order_id": "ORD008",
+    "customer_id": 8,
+    "total": 78.25,
+    "status": "completed",
+    "order_date": "2025-10-22"
+  },
+  {
+    "order_id": "ORD009",
+    "customer_id": 9,
+    "total": 156.50,
+    "status": "completed",
+    "order_date": "2025-10-23"
+  },
+  {
+    "order_id": "ORD010",
+    "customer_id": 10,
+    "total": 99.99,
+    "status": "completed",
+    "order_date": "2025-10-23"
+  }
+]

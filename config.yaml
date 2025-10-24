@@ -1,0 +1,62 @@
+# Data Scorecard Configuration
+
+data_sources:
+  - name: customers
+    type: csv
+    path: ./data/customers.csv
+
+  - name: orders
+    type: json
+    path: ./data/orders.json
+
+checks:
+  # Completeness Checks
+  - name: customer_email_completeness
+    source: customers
+    type: completeness
+    field: email
+    null_threshold: 0.05  # Max 5% null values allowed
+    description: "Ensure customer email addresses are present"
+
+  - name: customer_phone_completeness
+    source: customers
+    type: completeness
+    field: phone
+    null_threshold: 0.10  # Max 10% null values allowed
+    description: "Ensure customer phone numbers are present"
+
+  # Accuracy Checks
+  - name: customer_age_accuracy
+    source: customers
+    type: accuracy
+    field: age
+    data_type: integer
+    min_value: 0
+    max_value: 120
+    description: "Validate customer age is within reasonable range"
+
+  - name: order_total_accuracy
+    source: orders
+    type: accuracy
+    field: total
+    data_type: number
+    min_value: 0
+    description: "Ensure order total is a positive number"
+
+scoring:
+  thresholds:
+    green: 95    # 95-100% = GREEN (Excellent)
+    yellow: 85   # 85-94% = YELLOW (Warning)
+    red: 0       # 0-84% = RED (Critical)
+
+# Alert Configuration
+alerts:
+  email:
+    enabled: true  # Set to false to disable email alerts
+    recipients:
+      - jessica@procogia.com  # Primary recipient
+      # - colleague@company.com  # Uncomment to add more recipients
+    triggers:
+      - status: RED      # Send alerts for critical issues
+      - status: YELLOW   # Send alerts for warnings
+      # Remove YELLOW if you only want critical alerts
